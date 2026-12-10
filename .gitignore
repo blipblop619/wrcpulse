@@ -1,0 +1,15 @@
+.gradle/
+.idea/
+/build/
+/local.properties
+/.kotlin/
+/captures/
+.externalNativeBuild/
+.cxx/
+app/build/
+*.iml
+
+# Local Android SDK configuration
+local.properties
+.gradle/
+**/build/
